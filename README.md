@@ -15,5 +15,8 @@ where i found claude Shannon and the Shannon game and i found it cool.
 - and compare ypur score at the end
 - fair warning this game is very easy and can be beaten in 1 second if you have a supercomputer
 
+## play
+https://acookiefor2.github.io/shannon-game/
+
 ## ai use
 i used claude code to hunt down bugs and help with the entropy stuff
